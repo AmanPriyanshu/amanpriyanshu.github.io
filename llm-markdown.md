@@ -76,7 +76,7 @@ Invited lecture at Stanford (MS&E 319) on distillation, SFT, and RL for efficien
 
 ### Where Does the Vulnerability Live? Benchmarking and Training Agents for Repository-Scale Localization
 *Source: UC Berkeley Security Seminar*
-Invited talk on VLoc Bench and Antares: benchmarking and post-training specialized SLM agents for repository-scale vulnerability localization.
+Invited talk on VLoc Bench and Antares: benchmarking and post-training SLMs for repository-scale vulnerability localization.
 [Read more](https://seminar.berkeleysecurity.org/?talk=repository-scale-vulnerability-localization)
 
 ### Reasoning Models: An Introduction to More Logical Models
