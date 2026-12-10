@@ -69,6 +69,16 @@ Priyanshu said the biggest risk is organizations assuming their jailbreaking def
 The first open-weight security reasoning model, trained by Aman Priyanshu & team using custom RLVR environments.
 [Read more](https://blogs.cisco.com/security/foundation-sec-8b-reasoning-first-open-weight-security-reasoning-model)
 
+### Building Capable and Efficient Agents
+*Source: Stanford University*
+Invited lecture at Stanford (MS&E 319) on distillation, SFT, and RL for efficient cybersecurity agents by Aman Priyanshu & Supriti Vijay.
+[Read more](https://x.com/aminkarbasi/status/2129017547144217050)
+
+### Where Does the Vulnerability Live? Benchmarking and Training Agents for Repository-Scale Localization
+*Source: UC Berkeley Security Seminar*
+Invited talk on VLoc Bench and Antares: benchmarking and post-training specialized SLM agents for repository-scale vulnerability localization.
+[Read more](https://seminar.berkeleysecurity.org/?talk=repository-scale-vulnerability-localization)
+
 ### Reasoning Models: An Introduction to More Logical Models
 *Source: Cisco & TILOS Faculty Talks*
 Exploring reasoning models, their training, common pitfalls, and solutions as an AI Researcher @ Cisco.
