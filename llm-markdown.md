@@ -118,6 +118,21 @@ Aman Priyanshu and Supriti Vijay analysed expert activations in gpt-oss-20b and 
 
 ## Publications
 
+### [Et Tu, Brute? Economic Misalignment in Personal AI Agents](https://arxiv.org/abs/2609.24927)
+**Year:** 2026
+Aman Priyanshu, Supriti Vijay, Brian Jabarian, Niloofar Mireshghallah
+arXiv Preprint
+
+### [Vulnerability Localization Benchmark: Measuring Agentic Security Analysis at Repository Scale](https://arxiv.org/abs/2609.15939)
+**Year:** 2026
+Aman Priyanshu*, Supriti Vijay*, Kimia Majd*, Xuhong He, Fraser Burch, Takahiro Matsumoto, Jianliang He, Baturay Saglam, Arthur Goldblatt, Zhuoran Yang, Amin Karbasi
+arXiv Preprint
+
+### [Antares: Foundation Models for Agentic Vulnerability Localization](https://arxiv.org/abs/2608.02407)
+**Year:** 2026
+Supriti Vijay*, Aman Priyanshu*, Didier Chapoteau, Arthur Goldblatt, Jianliang He, Kimia Majd, Fraser Burch, Baturay Saglam, Takahiro Matsumoto, Zhuoran Yang, Amin Karbasi
+arXiv Preprint
+
 ### [Think Before You Retrieve: Learning Test-Time Adaptive Search with Small Language Models](https://arxiv.org/abs/2511.07581)
 **Year:** 2025
 Supriti Vijay*, Aman Priyanshu*, Anu Vellore, Baturay Saglam, Amin Karbasi
@@ -133,11 +148,6 @@ Technical Report (Foundation-AI, Cisco)
 Aman Priyanshu, Yash Maurya, Vy Tran, Suriya Ganesh Ayyamperumal
 USENIX Conference on Privacy Engineering Practice and Respect
 
-### [FRACTURED-SORRY-Bench: Framework for Revealing Attacks in Conversational Turns Undermining Refusal Efficacy and Defenses over SORRY-Bench](https://arxiv.org/abs/2408.16163)
-**Year:** 2024
-Aman Priyanshu*, Supriti Vijay*
-arXiv Preprint
-
 ### [AI Governance and Accountability: An Analysis of Anthropic's Claude](https://arxiv.org/abs/2407.01557)
 **Year:** 2024
 Aman Priyanshu, Yash Maurya, Zuofei Hong
@@ -146,11 +156,6 @@ arXiv Preprint
 ### [Are Chatbots Ready for Privacy-Sensitive Applications? An Investigation into Input Regurgitation and Prompt-Induced Sanitization](https://arxiv.org/abs/2305.15008)
 **Year:** 2023
 Aman Priyanshu*, Supriti Vijay*, Ayush Kumar, Rakshit Naidu, Fatemehsadat Mireshghallah
-arXiv Preprint
-
-### [AdaptKeyBERT: An Attention-Based Approach Towards Few-Shot & Zero-Shot Domain Adaptation of KeyBERT](https://arxiv.org/abs/2211.07499)
-**Year:** 2022
-Aman Priyanshu*, Supriti Vijay*
 arXiv Preprint
 
 ### [NERDA-Con: Extending NER models for Continual Learning - Integrating Distinct Tasks and Updating Distribution Shifts](https://arxiv.org/abs/2206.14607)
@@ -162,11 +167,6 @@ Updatable Machine Learning Workshop, ICML 2022
 **Year:** 2021
 Aman Priyanshu, Rakshit Naidu, Fatemehsadat Mireshghallah, Mohammad Malekzadeh
 Privacy Preserving Machine Learning Workshop, ACM CCS 2021
-
-### [When Differential Privacy Meets Interpretability: A Case Study](https://arxiv.org/abs/2106.13203)
-**Year:** 2021
-Rakshit Naidu*, Aman Priyanshu*, Aadith Kumar, Sasikanth Kotti, Haofan Wang, Fatemehsadat Mireshghallah
-Responsible Computer Vision Workshop, CVPR 2021 & Privacy Preserving Machine Learning Workshop, ACM CCS 2021
 
 ---
 
